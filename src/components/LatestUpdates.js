@@ -1,10 +1,10 @@
 import React from 'react';
 
 const ITEMS = [
-  { date: '08 Dec 2026', text: 'Kanchi School Portal is now more powerful and user friendly!' },
-  { date: '06 Dec 2026', text: 'New features added to Student Skills Portal' },
-  { date: '05 Dec 2026', text: 'ATL Innovation Lab activities announced' },
-  { date: '04 Dec 2026', text: 'Exam Schedule for JEE & NEET Released' },
+  { date: '08 Dec 2026', text: 'Kanchi School Portal is now more powerful and user friendly.' },
+  { date: '06 Dec 2026', text: 'New features have been added to the Student Skills Portal.' },
+  { date: '05 Dec 2026', text: 'ATL Innovation Lab activities have been announced.' },
+  { date: '04 Dec 2026', text: 'The exam schedule for JEE and NEET has been released.' },
 ];
 
 export default function LatestUpdates() {

@@ -4,7 +4,7 @@ const INFO = [
   {
     icon: 'fa-location-dot',
     label: 'Address',
-    lines: ['Kanchi Sankara Schools', 'West Tiruchendur, Tamil Nadu — 628 216'],
+    lines: ['Kanchi Sankara Schools', 'West Tiruchendur, Tamil Nadu 628 216'],
   },
   {
     icon: 'fa-phone',
@@ -19,7 +19,7 @@ const INFO = [
   {
     icon: 'fa-clock',
     label: 'Office Hours',
-    lines: ['Mon – Sat: 8:00 AM – 4:00 PM', 'Sunday: Closed'],
+    lines: ['Monday to Saturday: 8:00 AM to 4:00 PM', 'Sunday: Closed'],
   },
 ];
 

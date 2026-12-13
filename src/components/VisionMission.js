@@ -3,8 +3,8 @@ import React from 'react';
 const VISION_MISSION = [
   {
     icon: 'fa-eye',
-    title: 'Our Vision',
-    desc: 'To be a centre of excellence that empowers every student with knowledge, character, and the confidence to lead a purposeful life.',
+    title: 'Our Objective',
+    desc: 'To provide holistic and quality education that develops knowledge, skills, values, creativity, and confidence in every student, preparing them to become responsible individuals and future leaders.',
   },
   {
     icon: 'fa-bullseye',

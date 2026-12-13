@@ -1,8 +1,5 @@
 import React from 'react';
-
-const P = process.env.PUBLIC_URL;
-const KSV_LOGO    = `${P}/ksv%20logo.jpeg`;
-const MATRIC_LOGO = `${P}/matric%20logo.jpeg`;
+import AnimatedLogo from './AnimatedLogo';
 
 export default function Footer() {
   return (
@@ -10,8 +7,7 @@ export default function Footer() {
       <footer className="ft">
         <div className="ft-in">
           <div className="ft-brand">
-            <img src={MATRIC_LOGO} alt="Kanchi Sri Sankara Academy" className="ft-logo ft-logo-circle" />
-            <img src={KSV_LOGO}    alt="Kanchi Sankara Vidhyashram" className="ft-logo ft-logo-shield" />
+            <AnimatedLogo className="ft-logo" />
             <div>
               <div className="ft-name">KANCHI SANKARA SCHOOLS</div>
               <div className="ft-loc">West Tiruchendur</div>
@@ -35,7 +31,7 @@ export default function Footer() {
               <a href="#!">Help</a>
             </div>
             <div className="ft-social">
-              <span>Follow Us :</span>
+              <span>Follow Us:</span>
               <a href="#!" className="ft-si"><i className="fa-brands fa-youtube" /></a>
               <a href="#!" className="ft-si"><i className="fa-brands fa-facebook-f" /></a>
               <a href="#!" className="ft-si"><i className="fa-solid fa-globe" /></a>
@@ -43,7 +39,7 @@ export default function Footer() {
           </div>
         </div>
         <div className="ft-copy">
-          © {new Date().getFullYear()} Kanchi Sankara Schools, West Tiruchendur. All Rights Reserved.
+          © {new Date().getFullYear()} Kanchi Sankara Schools, West Tiruchendur. All rights reserved.
           <div className="ft-dev">Developed by Sathish M.</div>
         </div>
       </footer>
@@ -61,9 +57,7 @@ export default function Footer() {
           gap: 18px; padding: 18px 30px;
         }
         .ft-brand { display: flex; align-items: center; gap: 11px; }
-        .ft-logo { width: 50px; height: 50px; object-fit: contain; border: 2px solid #FDC629; background: #fff; flex-shrink: 0; }
-        .ft-logo-circle { border-radius: 50%; }
-        .ft-logo-shield  { border-radius: 6px; }
+        .ft-logo { width: 111px; height: 50px; object-fit: contain; flex-shrink: 0; }
         .ft-name { color: #fff; font-size: 14px; font-weight: 700; }
         .ft-loc  { color: #FDC629; font-size: 12px; }
         .ft-div  { width: 1px; height: 42px; background: rgba(255,255,255,.2); }

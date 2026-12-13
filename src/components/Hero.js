@@ -12,7 +12,7 @@ export default function Hero() {
         <button className="h-arr h-arr-r"><i className="fa-solid fa-chevron-right" /></button>
 
         <div className="hero-image-viewer">
-          <img src="/background.webp" alt="Kanchi Sankara Schools Digital Hub" className="h-ann-img" />
+          <img src="/background1.jpeg" alt="Kanchi Sankara Schools Digital Hub" className="h-ann-img" />
         </div>
 
         {/* text overlay on left */}
@@ -21,7 +21,7 @@ export default function Hero() {
             <p className="h-welcome">Welcome to</p>
             <h1 className="h-title">Kanchi Sankara<br />Schools</h1>
             <h2 className="h-hub">Digital Hub</h2>
-            <p className="h-tag">Nurturing Minds... Inspiring Futures...</p>
+            <p className="h-tag">Nurturing Minds. Inspiring Futures.</p>
             <a href="#portals" className="h-btn">
               Explore Our Portals &nbsp;<i className="fa-solid fa-arrow-right" />
             </a>
@@ -55,7 +55,7 @@ export default function Hero() {
           content: "";
           position: absolute;
           inset: 0;
-          background: url('/background.webp') center / 100% 100% no-repeat;
+          background: url('/background1.jpeg') center / 100% 100% no-repeat;
           filter: blur(25px);
           opacity: .35;
           transform: scale(1.08);

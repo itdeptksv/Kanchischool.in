@@ -6,6 +6,7 @@ import VisionMission from './components/VisionMission';
 import PortalCards from './components/PortalCards';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
+import OfflineNotice from './components/OfflineNotice';
 
 export default function App() {
   return (
@@ -19,6 +20,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <OfflineNotice />
 
       <style>{`
         .app { min-height: 100vh; display: flex; flex-direction: column; background: #e8edf5; }

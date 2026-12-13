@@ -24,13 +24,13 @@ export default function OurStory() {
           <div className="os-body">
             <div className="os-text">
               <p>
-                Kanchi Sankara Schools was established with a singular vision — to provide every child with an education that goes beyond textbooks. Rooted in the rich traditions of the Kanchi Kamakoti Peetam, our schools blend timeless Indian values with modern academic rigour to shape well-rounded individuals ready for tomorrow's world.
+                Kanchi Sankara Schools was established with a singular vision: to provide every child with an education that goes beyond textbooks. Rooted in the rich traditions of the Kanchi Kamakoti Peetam, our schools blend timeless Indian values with modern academic rigour to shape well-rounded individuals ready for tomorrow's world.
               </p>
               <p>
                 Over the years, we have grown into a trusted institution serving thousands of students across our campuses. Our dedicated faculty, state-of-the-art infrastructure, and student-first approach have consistently produced outstanding results in academics, sports, arts, and community service.
               </p>
               <p>
-                Today, through our <strong>Digital Hub</strong>, we extend that commitment into the digital realm — bringing examinations, skill development, and school management into a single, seamless platform accessible to students, parents, and staff alike.
+                Today, through our <strong>Digital Hub</strong>, we extend that commitment into the digital realm, bringing examinations, skill development, and school management into a single, seamless platform accessible to students, parents, and staff alike.
               </p>
 
             </div>
