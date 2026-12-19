@@ -27,16 +27,6 @@ const APPS = [
     color: '#2e7d32', bg: '#edf7ee', bd: '#b8deba',
     url: 'https://kanchiskillseducation.cloud.run/',
   },
-  {
-    short: null,
-    title: 'Kanchi Transport',
-    org: null,
-    release: null,
-    desc: 'School transportation and bus management system.',
-    icon: 'fa-bus-simple',
-    color: '#e65100', bg: '#fff8f0', bd: '#ffcc80',
-    url: '#transport',
-  },
 ];
 
 export default function PortalCards() {
@@ -80,7 +70,9 @@ export default function PortalCards() {
         }
         .pc-grid {
           display: grid;
-          grid-template-columns: repeat(3, 1fr);
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          max-width: 820px;
+          margin: 0 auto;
           gap: 22px;
         }
         .pc-card {

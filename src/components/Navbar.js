@@ -4,7 +4,7 @@ import AnimatedLogo from './AnimatedLogo';
 const LINKS = [
   { label: 'Home',         icon: 'fa-house',       active: true, href: '#home' },
   { label: 'About Us',     icon: 'fa-circle-info', drop: ['Our Story','Vision & Mission'] },
-  { label: 'Applications', icon: 'fa-th-large',    drop: ['Kanchi Testing Agency','Kanchi Skill Education','Kanchi Transport'] },
+  { label: 'Applications', icon: 'fa-th-large',    drop: ['Kanchi Testing Agency','Kanchi Skill Education'] },
   { label: 'Contact',      icon: 'fa-envelope',    href: '#contact' },
 ];
 
@@ -13,7 +13,6 @@ const DROPDOWN_HREF_MAP = {
   'Vision & Mission': '#about-vision',
   'Kanchi Testing Agency': '#portals',
   'Kanchi Skill Education': '#portals',
-  'Kanchi Transport': '#transport',
 };
 
 export default function Navbar() {

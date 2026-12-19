@@ -32,9 +32,9 @@ export default function Footer() {
             </div>
             <div className="ft-social">
               <span>Follow Us:</span>
-              <a href="#!" className="ft-si"><i className="fa-brands fa-youtube" /></a>
-              <a href="#!" className="ft-si"><i className="fa-brands fa-facebook-f" /></a>
-              <a href="#!" className="ft-si"><i className="fa-solid fa-globe" /></a>
+              <a href="https://www.youtube.com/@kanchisankaravidyashramtir967" className="ft-si" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i className="fa-brands fa-youtube" /></a>
+              <a href="https://www.instagram.com/kanchisankaravidhyashram?gwpx=N29lYmR6aWVveGtj" className="ft-si" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i className="fa-brands fa-instagram" /></a>
+              <a href="https://www.facebook.com/share/1KADpc4MTe/" className="ft-si" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i className="fa-brands fa-facebook-f" /></a>
             </div>
           </div>
         </div>
