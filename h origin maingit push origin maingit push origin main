@@ -1,0 +1,23 @@
+[33m38e23bde[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Fix Contact Us EmailJS integration
+ build/asset-manifest.json                          |   6 [32m+[m[31m--[m
+ build/index.html                                   |   4 [32m+[m[31m-[m
+ node_modules/.cache/.eslintcache                   |   2 [32m+[m[31m-[m
+ node_modules/.cache/default-development/0.pack     | Bin [31m898115[m -> [32m1150066[m bytes
+ node_modules/.cache/default-development/1.pack     | Bin [31m28740341[m -> [32m46954[m bytes
+ node_modules/.cache/default-development/10.pack    | Bin [31m59641[m -> [32m0[m bytes
+ node_modules/.cache/default-development/11.pack    | Bin [31m97947[m -> [32m0[m bytes
+ node_modules/.cache/default-development/12.pack    | Bin [31m29004324[m -> [32m0[m bytes
+ node_modules/.cache/default-development/2.pack     | Bin [31m205945[m -> [32m17473[m bytes
+ node_modules/.cache/default-development/7.pack     | Bin [31m78305[m -> [32m0[m bytes
+ node_modules/.cache/default-development/8.pack     | Bin [31m1383[m -> [32m0[m bytes
+ node_modules/.cache/default-development/9.pack     | Bin [31m151611[m -> [32m0[m bytes
+ node_modules/.cache/default-development/index.pack | Bin [31m1503230[m -> [32m1505453[m bytes
+ .../.cache/default-development/index.pack.old      | Bin [31m1503139[m -> [32m1505067[m bytes
+ .../.cache/default-development/unreferenced.json   |   2 [32m+[m[31m-[m
+ public/index.html                                  |   4 [32m+[m[31m-[m
+ src/App.js                                         |  29 [32m++++++++++[m[31m-[m
+ src/components/Footer.js                           |   6 [32m+[m[31m--[m
+ src/components/IntroScreen.js                      |  58 [32m+++++++++++++++++++++[m
+ src/components/Navbar.js                           |   3 [32m+[m[31m-[m
+ src/components/PortalCards.js                      |  14 [32m++[m[31m---[m
+ 21 files changed, 102 insertions(+), 26 deletions(-)
