@@ -1,4 +1,9 @@
 import React, { useState } from 'react';
+import emailjs from '@emailjs/browser';
+
+const SERVICE_ID = 'service_b7gfnx4';
+const TEMPLATE_ID = 'template_w8xaj5m';
+const PUBLIC_KEY = 'BGAz544kBxHnsxkNO';
 
 const INFO = [
   {
@@ -26,13 +31,59 @@ const INFO = [
 export default function Contact() {
   const [form, setForm] = useState({ name: '', email: '', subject: '', message: '' });
   const [sent, setSent] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState('');
 
   const handle = e => setForm(f => ({ ...f, [e.target.name]: e.target.value }));
 
-  const submit = e => {
+  const submit = async e => {
     e.preventDefault();
-    setSent(true);
-    setForm({ name: '', email: '', subject: '', message: '' });
+
+    if (loading) return;
+
+    console.log('[Contact] Form submission started');
+    setLoading(true);
+    setError('');
+
+    try {
+      const templateParams = {
+        name: form.name,
+        email: form.email,
+        subject: form.subject,
+        message: form.message,
+      };
+
+      console.log('[Contact] EmailJS request started');
+
+      const response = await emailjs.send(
+        SERVICE_ID,
+        TEMPLATE_ID,
+        templateParams,
+        { publicKey: PUBLIC_KEY }
+      );
+
+      console.log('[Contact] EmailJS success response:', {
+        status: response && response.status,
+        text: response && response.text,
+      });
+
+      setSent(true);
+      setForm({ name: '', email: '', subject: '', message: '' });
+    } catch (err) {
+      console.error('[Contact] EmailJS failure response:', {
+        status: err && err.status,
+        text: err && err.text,
+        message: err && err.message,
+      });
+      const detail = err && (err.text || err.message);
+      if (detail) {
+        setError('Unable to send your message: ' + detail);
+      } else {
+        setError('Unable to send your message right now. Please try again later.');
+      }
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -68,7 +119,15 @@ export default function Contact() {
                   <i className="fa-solid fa-circle-check" />
                   <h4>Message Sent!</h4>
                   <p>Thank you for reaching out. We will get back to you shortly.</p>
-                  <button className="ct-again" onClick={() => setSent(false)}>Send Another</button>
+                  <button
+                    className="ct-again"
+                    onClick={() => {
+                      setSent(false);
+                      setError('');
+                    }}
+                  >
+                    Send Another
+                  </button>
                 </div>
               ) : (
                 <form className="ct-form" onSubmit={submit}>
@@ -90,8 +149,28 @@ export default function Contact() {
                     <label>Message</label>
                     <textarea name="message" value={form.message} onChange={handle} rows={5} placeholder="Write your message here..." required />
                   </div>
-                  <button type="submit" className="ct-submit">
-                    Send Message &nbsp;<i className="fa-solid fa-paper-plane" />
+                  {error && (
+                    <p
+                      role="alert"
+                      style={{
+                        color: '#c62828',
+                        fontSize: '13px',
+                        margin: 0,
+                      }}
+                    >
+                      {error}
+                    </p>
+                  )}
+                  <button
+                    type="submit"
+                    className="ct-submit"
+                    disabled={loading}
+                    style={{
+                      opacity: loading ? 0.7 : 1,
+                      cursor: loading ? 'not-allowed' : 'pointer',
+                    }}
+                  >
+                    {loading ? 'Sending...' : 'Send Message'} &nbsp;<i className="fa-solid fa-paper-plane" />
                   </button>
                 </form>
               )}
@@ -173,6 +252,7 @@ export default function Contact() {
           cursor: pointer; transition: all .22s; align-self: flex-start;
         }
         .ct-submit:hover { background: #0755B8; transform: translateY(-2px); }
+        .ct-submit:disabled { transform: none; }
 
         /* success */
         .ct-success {
