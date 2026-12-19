@@ -9,22 +9,22 @@ const INFO = [
   {
     icon: 'fa-location-dot',
     label: 'Address',
-    lines: ['Kanchi Sankara Schools', 'West Tiruchendur, Tamil Nadu 628 216'],
+    lines: ['1/238, Manakadu Road, West Thiruchendur, Tamil Nadu 628 205'],
   },
   {
     icon: 'fa-phone',
     label: 'Phone',
-    lines: ['+91 XXXXX XXXXX', '+91 XXXXX XXXXX'],
+    lines: ['+91 9395871555', '+91 9150800590'],
   },
   {
     icon: 'fa-envelope',
     label: 'Email',
-    lines: ['info@kanchischool.in', 'principal@kanchischool.in'],
+    lines: ['office@ksv.edu.in', 'kssams2003@yahoo.co.in'],
   },
   {
     icon: 'fa-clock',
     label: 'Office Hours',
-    lines: ['Monday to Saturday: 8:00 AM to 4:00 PM', 'Sunday: Closed'],
+    lines: ['Mon – Sat: 8:00 AM – 6:00 PM', 'Sunday: Closed'],
   },
 ];
 
